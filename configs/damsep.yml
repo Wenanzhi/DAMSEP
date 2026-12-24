@@ -1,0 +1,11 @@
+sample_rate: 8000
+n_srcs: 2
+n_fft: 256
+stride: 64
+n_layers: 6
+attn_n_head: 4
+attn_approx_qk_dim: 512
+emb_dim: 16
+emb_ks: 8
+emb_hs: 1
+eps: 1.0e-5
